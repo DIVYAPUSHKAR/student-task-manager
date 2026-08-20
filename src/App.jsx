@@ -46,6 +46,12 @@ function App() {
           </div>
         ))}
       </div>
+
+      {tasks.length > 0 && (
+        <button onClick={() => setTasks([])}>
+          Clear All
+        </button>
+      )}
     </div>
   );
 }
